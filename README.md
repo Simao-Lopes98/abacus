@@ -1,6 +1,11 @@
 # abacus
 Engineering Calculator
 
+> [!WARNING]
+> **Vibe coded.** This project was written largely by an AI assistant (Claude)
+> and has had only light human review. It has unit tests, but double-check
+> results before relying on them for anything important.
+
 A terminal calculator built around power-of-3 SI prefixes. Results are shown
 in engineering notation by default (`0.0047` → `4.7m`).
 
